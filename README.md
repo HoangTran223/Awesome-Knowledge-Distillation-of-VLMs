@@ -6,8 +6,8 @@
 [![Conference](https://img.shields.io/badge/EMNLP-2026-blue.svg)](https://2026.emnlp.org/)
 ![2021–2023 papers](https://img.shields.io/badge/2021--2023%20papers-51-lightgrey)
 ![2024 papers](https://img.shields.io/badge/2024%20papers-26-yellow)
-![2025 papers](https://img.shields.io/badge/2025%20papers-47-orange)
-![2026 papers](https://img.shields.io/badge/2026%20papers-50-6f42c1)
+![2025 papers](https://img.shields.io/badge/2025%20papers-46-orange)
+![2026 papers](https://img.shields.io/badge/2026%20papers-78-6f42c1)
 
 <h3>Official repository of the EMNLP 2026 paper.</h3>
 
@@ -15,6 +15,7 @@
 
 ## 🔔 News
 
+- **[28/12/2026]** Updated the survey with papers from NeurIPS 2026.
 - **[17/11/2026]** Updated the survey with papers from EMNLP 2026 and ECCV 2026.
 - **[02/10/2026]** Updated the survey with papers from CVPR 2026, ACL 2026, and ICML 2026.
 - **[10/09/2026]** Camera-ready version for EMNLP 2026 is now available on the [ACL Anthology](https://aclanthology.org/2026.findings-emnlp.180/).
@@ -69,6 +70,20 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Logit Distillation**
 
+* Visual-Advantage On-Policy Distillation for Vision-Language Models [[Paper]](https://neurips.cc/virtual/2026/poster/149701) ![](https://img.shields.io/badge/year-2026-red)
+* ViCO: A Training Strategy towards Semantic Aware Dynamic High-Resolution [[Paper]](https://neurips.cc/virtual/2026/poster/150712) ![](https://img.shields.io/badge/year-2026-red)
+* Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/151295) ![](https://img.shields.io/badge/year-2026-red)
+* Watching Itself Watch: Self-Auditing Visual Reliance for Video Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/152190) ![](https://img.shields.io/badge/year-2026-red)
+* Co-Evolving Policy Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/152206) ![](https://img.shields.io/badge/year-2026-red)
+* VC-OPD: Visual Counterfactual On-Policy Distillation for Grounded Vision-Language Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/152275) ![](https://img.shields.io/badge/year-2026-red)
+* Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs [[Paper]](https://neurips.cc/virtual/2026/poster/152441) ![](https://img.shields.io/badge/year-2026-red)
+* Med-Agentic: Distilling Agentic Medical Reasoning with Internalized Meta-Capabilities [[Paper]](https://neurips.cc/virtual/2026/poster/153012) ![](https://img.shields.io/badge/year-2026-red)
+* DeltaPrompts: Escaping the Zero-Delta Trap in Multimodal Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/153494) ![](https://img.shields.io/badge/year-2026-red)
+* VISD: Enhancing Video Reasoning via Structured Self-Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/154414) ![](https://img.shields.io/badge/year-2026-red)
+* Mental Imagery That Matters: Curing Latent Collapse in Multimodal Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/154565) ![](https://img.shields.io/badge/year-2026-red)
+* Learn Where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding [[Paper]](https://neurips.cc/virtual/2026/poster/155839) ![](https://img.shields.io/badge/year-2026-red)
+* GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/155907) ![](https://img.shields.io/badge/year-2026-red)
+* DHO: Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization [[Paper]](https://neurips.cc/virtual/2026/poster/151357) ![](https://img.shields.io/badge/year-2026-red)
 * LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-driven Prompt Self-Distillation [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LOREAL_Mitigating_Low-Resolution_Challenges_in_Vision-Language_Models_with_Attribute-driven_Prompt_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Hyper-ICL: Attention Calibration with Hyperbolic Anchor Distillation for Multimodal In-Context Learning [[Paper]](https://proceedings.mlr.press/v306/alipour-talemi26a.html) ![](https://img.shields.io/badge/year-2026-red)
 * Video-OPD: Efficient Post-Training of Multimodal Large Language Models for Temporal Video Grounding via On-Policy Distillation [[Paper]](https://proceedings.mlr.press/v306/li26im.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -76,7 +91,7 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * MoPD: Mixture-of-Prompts Distillation for Vision-Language Models [[Paper]](https://doi.org/10.1109/TMM.2025.3645615) ![](https://img.shields.io/badge/year-2026-red)
 * Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026F/html/Sun_Switch-KD_Visual-Switch_Knowledge_Distillation_for_Vision-Language_Models_CVPRF_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Prompt-stable knowledge distillation of vision-language models for efficient waste classification in material recovery facilities [[Paper]](https://www.sciencedirect.com/science/article/pii/S0921344926001096) ![](https://img.shields.io/badge/year-2026-red)
-* Hide to See: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation [[Paper]](https://arxiv.org/abs/2605.11651) ![](https://img.shields.io/badge/year-2026-red)
+* Hide to See: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/149574) ![](https://img.shields.io/badge/year-2026-red)
 * Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs [[Paper]](https://proceedings.mlr.press/v306/chen26am.html) ![](https://img.shields.io/badge/year-2026-red)
 * Large Language Model Teaches Visual Students: Cross-Modality Transfer of Fine-Grained Conceptual Knowledge [[Paper]](https://proceedings.mlr.press/v306/liang26ac.html) ![](https://img.shields.io/badge/year-2026-red)
 * Cross-Modal Knowledge Distillation without Paired Data: Theoretical Foundation and Algorithm [[Paper]](https://proceedings.mlr.press/v306/tran26e.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -87,7 +102,6 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * EM-KD: Distilling Efficient Multimodal Large Language Model with Unbalanced Vision Tokens [[Paper]](https://arxiv.org/abs/2511.21106) ![](https://img.shields.io/badge/year-2025-orange)
 * AMMKD: Adaptive Multimodal Multi-Teacher Distillation for Lightweight Vision-Language Models [[Paper]](https://arxiv.org/abs/2509.00039) ![](https://img.shields.io/badge/year-2025-orange)
 * VL2Lite: Task-Specific Knowledge Distillation from Large Vision-Language Models to Lightweight Networks [[Paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Jang_VL2Lite_Task-Specific_Knowledge_Distillation_from_Large_Vision-Language_Models_to_Lightweight_CVPR_2025_paper.pdf) ![](https://img.shields.io/badge/year-2025-orange)
-* DHO: Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization [[Paper]](https://arxiv.org/abs/2505.07675) ![](https://img.shields.io/badge/year-2025-orange)
 * Visual-Language Model Knowledge Distillation Method for Image Quality Assessment [[Paper]](https://arxiv.org/abs/2507.15680) ![](https://img.shields.io/badge/year-2025-orange)
 * Align-KD: Distilling Cross-Modal Alignment Knowledge for Mobile Vision-Language Large Model Enhancement [[Paper]](https://openaccess.thecvf.com/content/CVPR2025/papers/Feng_Align-KD_Distilling_Cross-Modal_Alignment_Knowledge_for_Mobile_Vision-Language_Large_Model_CVPR_2025_paper.pdf) ![](https://img.shields.io/badge/year-2024-yellow)
 * PromptKD: Unsupervised Prompt Distillation for Vision-Language Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2024/papers/Li_PromptKD_Unsupervised_Prompt_Distillation_for_Vision-Language_Models_CVPR_2024_paper.pdf) ![](https://img.shields.io/badge/year-2024-yellow)
@@ -97,6 +111,9 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Sequence Distillation**
 
+* MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods [[Paper]](https://neurips.cc/virtual/2026/poster/139294) ![](https://img.shields.io/badge/year-2026-red)
+* Reason in the Words You Speak: Idiolectal Paraphrasing Off-Policy Traces for Reasoning Distillation in VideoLLMs [[Paper]](https://neurips.cc/virtual/2026/poster/149165) ![](https://img.shields.io/badge/year-2026-red)
+* Beyond SFT-to-RL: Pre-alignment via Black-box On-policy Distillation for Multimodal RL [[Paper]](https://neurips.cc/virtual/2026/poster/153111) ![](https://img.shields.io/badge/year-2026-red)
 * Beyond Weak Supervision: MLLMs-Guided Graded Knowledge Distillation for Unsupervised Camouflaged Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Beyond_Weak_Supervision_MLLMs-Guided_Graded_Knowledge_Distillation_for_Unsupervised_Camouflaged_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * LEAF: Towards Lightweight Explainable Hateful Video Detection via Self-Grounding CoT Guided Stage-Wise Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.604/) ![](https://img.shields.io/badge/year-2026-red)
 * Resource-Limited Joint Multimodal Sentiment Reasoning and Classification via Chain-of-Thought Enhancement and Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.784/) ![](https://img.shields.io/badge/year-2026-red)
@@ -125,6 +142,10 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Hidden-state Distillation**
 
+* HEED: Density-Weighted Residual Alignment for Hybrid Vision-Language Model Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/150667) ![](https://img.shields.io/badge/year-2026-red)
+* HandXFM: Semantic-Structural Distillation for Hand Radiograph Foundation Models [[Paper]](https://neurips.cc/virtual/2026/poster/150797) ![](https://img.shields.io/badge/year-2026-red)
+* Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling [[Paper]](https://neurips.cc/virtual/2026/poster/151938) ![](https://img.shields.io/badge/year-2026-red)
+* ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder [[Paper]](https://neurips.cc/virtual/2026/poster/151998) ![](https://img.shields.io/badge/year-2026-red)
 * Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * PseudoGD: Enhancing Spatial Reasoning in Vision-Language Models through Pseudo Geometric Knowledge Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.1539/) ![](https://img.shields.io/badge/year-2026-red)
 * DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation [[Paper]](https://aclanthology.org/2026.acl-long.2177/) ![](https://img.shields.io/badge/year-2026-red)
@@ -157,6 +178,7 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Attention Distillation**
 
+* Spatial Representation Distillation and Knowledge Routing for Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/154721) ![](https://img.shields.io/badge/year-2026-red)
 * Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation [[Paper]](https://arxiv.org/abs/2607.02593) ![](https://img.shields.io/badge/year-2026-red)
 * Hyper-ICL: Attention Calibration with Hyperbolic Anchor Distillation for Multimodal In-Context Learning [[Paper]](https://proceedings.mlr.press/v306/alipour-talemi26a.html) ![](https://img.shields.io/badge/year-2026-red)
 * Beyond Next-Token Alignment: Distilling Multimodal Large Language Models via Token Interactions [[Paper]](https://proceedings.mlr.press/v306/chen26gr.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -171,6 +193,8 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Cross-modal Feature Distillation**
 
+* LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving [[Paper]](https://neurips.cc/virtual/2026/poster/148177) ![](https://img.shields.io/badge/year-2026-red)
+* ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/151797) ![](https://img.shields.io/badge/year-2026-red)
 * Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Prompt-Anchored_Vision-Text_Distillation_for_Lifelong_Person_Re-identification_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_NoOVD_Novel_Category_Discovery_and_Embedding_for_Open-Vocabulary_Object_Detection_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Reconstructing CLIP for Open-Vocabulary Dense Perception [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Reconstructing_CLIP_for_Open-Vocabulary_Dense_Perception_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -213,6 +237,10 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Similarity-based Distillation**
 
+* ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder [[Paper]](https://neurips.cc/virtual/2026/poster/151998) ![](https://img.shields.io/badge/year-2026-red)
+* Multi-view Relational Distillation for Spatial Reasoning with Vision-Language Models [[Paper]](https://neurips.cc/virtual/2026/poster/152091) ![](https://img.shields.io/badge/year-2026-red)
+* COMET: Decoupled Distillation, Routing, and Capacity Control for Task-Agnostic Continual Vision-Language Learning [[Paper]](https://neurips.cc/virtual/2026/poster/152607) ![](https://img.shields.io/badge/year-2026-red)
+* TACO: Towards Task-Consistent Open-Vocabulary Adaptation in Video Recognition [[Paper]](https://neurips.cc/virtual/2026/poster/154934) ![](https://img.shields.io/badge/year-2026-red)
 * SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations [[Paper]](https://aclanthology.org/2026.emnlp-main.1187/) ![](https://img.shields.io/badge/year-2026-red)
 * Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs [[Paper]](https://proceedings.mlr.press/v306/chen26am.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -229,6 +257,7 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 **Contrastive Distillation**
 
+* Mind the Heads: Topological Representation Alignment for Multimodal LLMs [[Paper]](https://neurips.cc/virtual/2026/poster/152687) ![](https://img.shields.io/badge/year-2026-red)
 * CLIP-CID: Efficient CLIP Distillation via Cluster-Instance Discrimination [[Paper]](https://doi.org/10.1609/aaai.v39i20.35505) ![](https://img.shields.io/badge/year-2025-orange)
 * Cyclic Contrastive Knowledge Transfer for Open-Vocabulary Object Detection [[Paper]](https://arxiv.org/abs/2503.11005) ![](https://img.shields.io/badge/year-2025-orange)
 * MobileCLIP: Fast Image-Text Models through Multi-Modal Reinforced Training [[Paper]](https://arxiv.org/abs/2311.17049) ![](https://img.shields.io/badge/year-2024-yellow)
@@ -258,6 +287,18 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 | Multi-teacher Distillation  | [Section VII](#section-vii-multi-teacher-distillation) |
 
 ## Section IV: White-box Distillation
+* Visual-Advantage On-Policy Distillation for Vision-Language Models [[Paper]](https://neurips.cc/virtual/2026/poster/149701) ![](https://img.shields.io/badge/year-2026-red)
+* HEED: Density-Weighted Residual Alignment for Hybrid Vision-Language Model Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/150667) ![](https://img.shields.io/badge/year-2026-red)
+* ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/151797) ![](https://img.shields.io/badge/year-2026-red)
+* Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling [[Paper]](https://neurips.cc/virtual/2026/poster/151938) ![](https://img.shields.io/badge/year-2026-red)
+* ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder [[Paper]](https://neurips.cc/virtual/2026/poster/151998) ![](https://img.shields.io/badge/year-2026-red)
+* Multi-view Relational Distillation for Spatial Reasoning with Vision-Language Models [[Paper]](https://neurips.cc/virtual/2026/poster/152091) ![](https://img.shields.io/badge/year-2026-red)
+* VC-OPD: Visual Counterfactual On-Policy Distillation for Grounded Vision-Language Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/152275) ![](https://img.shields.io/badge/year-2026-red)
+* COMET: Decoupled Distillation, Routing, and Capacity Control for Task-Agnostic Continual Vision-Language Learning [[Paper]](https://neurips.cc/virtual/2026/poster/152607) ![](https://img.shields.io/badge/year-2026-red)
+* Mind the Heads: Topological Representation Alignment for Multimodal LLMs [[Paper]](https://neurips.cc/virtual/2026/poster/152687) ![](https://img.shields.io/badge/year-2026-red)
+* DeltaPrompts: Escaping the Zero-Delta Trap in Multimodal Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/153494) ![](https://img.shields.io/badge/year-2026-red)
+* Spatial Representation Distillation and Knowledge Routing for Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/154721) ![](https://img.shields.io/badge/year-2026-red)
+* TACO: Towards Task-Consistent Open-Vocabulary Adaptation in Video Recognition [[Paper]](https://neurips.cc/virtual/2026/poster/154934) ![](https://img.shields.io/badge/year-2026-red)
 * Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * PseudoGD: Enhancing Spatial Reasoning in Vision-Language Models through Pseudo Geometric Knowledge Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.1539/) ![](https://img.shields.io/badge/year-2026-red)
@@ -278,7 +319,7 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * LinMU: Multimodal Understanding Made Linear [[Paper]](https://arxiv.org/abs/2601.01322) ![](https://img.shields.io/badge/year-2026-red)
 * FLARE: Learning Future-Aware Latent Representations from Vision-Language Models for Autonomous Driving [[Paper]](https://arxiv.org/abs/2601.05611) ![](https://img.shields.io/badge/year-2026-red)
 * DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer [[Paper]](https://arxiv.org/abs/2603.15166) ![](https://img.shields.io/badge/year-2026-red)
-* Hide to See: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation [[Paper]](https://arxiv.org/abs/2605.11651) ![](https://img.shields.io/badge/year-2026-red)
+* Hide to See: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/149574) ![](https://img.shields.io/badge/year-2026-red)
 * Prodistill: A Progressive Prompting Framework for Fine-Grained VLM Distillation [[Paper]](https://ieeexplore.ieee.org/document/11461281/) ![](https://img.shields.io/badge/year-2026-red)
 * HieRD: Hierarchical Relational Distillation for Vision-Language Embedding Models [[Paper]](https://proceedings.mlr.press/v306/le26b.html) ![](https://img.shields.io/badge/year-2026-red)
 * Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs [[Paper]](https://proceedings.mlr.press/v306/chen26am.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -303,6 +344,9 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * DIDE: Distilled Dual-Encoder Model for Vision-Language Understanding [[Paper]](https://doi.org/10.18653/v1/2022.emnlp-main.608) ![](https://img.shields.io/badge/year-2022-lightgrey)
 
 ## Section V: Black-box Distillation
+* MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods [[Paper]](https://neurips.cc/virtual/2026/poster/139294) ![](https://img.shields.io/badge/year-2026-red)
+* Reason in the Words You Speak: Idiolectal Paraphrasing Off-Policy Traces for Reasoning Distillation in VideoLLMs [[Paper]](https://neurips.cc/virtual/2026/poster/149165) ![](https://img.shields.io/badge/year-2026-red)
+* Beyond SFT-to-RL: Pre-alignment via Black-box On-policy Distillation for Multimodal RL [[Paper]](https://neurips.cc/virtual/2026/poster/153111) ![](https://img.shields.io/badge/year-2026-red)
 * Beyond Weak Supervision: MLLMs-Guided Graded Knowledge Distillation for Unsupervised Camouflaged Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Beyond_Weak_Supervision_MLLMs-Guided_Graded_Knowledge_Distillation_for_Unsupervised_Camouflaged_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * LEAF: Towards Lightweight Explainable Hateful Video Detection via Self-Grounding CoT Guided Stage-Wise Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.604/) ![](https://img.shields.io/badge/year-2026-red)
 * Resource-Limited Joint Multimodal Sentiment Reasoning and Classification via Chain-of-Thought Enhancement and Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.784/) ![](https://img.shields.io/badge/year-2026-red)
@@ -327,6 +371,14 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * Bridging the Gap between Object and Image-Level Representations for Open-Vocabulary Detection [[Paper]](https://arxiv.org/abs/2207.03482) ![](https://img.shields.io/badge/year-2022-lightgrey)
 
 ## Section VI: Self-Distillation
+* ViCO: A Training Strategy towards Semantic Aware Dynamic High-Resolution [[Paper]](https://neurips.cc/virtual/2026/poster/150712) ![](https://img.shields.io/badge/year-2026-red)
+* Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/151295) ![](https://img.shields.io/badge/year-2026-red)
+* Watching Itself Watch: Self-Auditing Visual Reliance for Video Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/152190) ![](https://img.shields.io/badge/year-2026-red)
+* Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs [[Paper]](https://neurips.cc/virtual/2026/poster/152441) ![](https://img.shields.io/badge/year-2026-red)
+* VISD: Enhancing Video Reasoning via Structured Self-Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/154414) ![](https://img.shields.io/badge/year-2026-red)
+* Mental Imagery That Matters: Curing Latent Collapse in Multimodal Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/154565) ![](https://img.shields.io/badge/year-2026-red)
+* Learn Where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding [[Paper]](https://neurips.cc/virtual/2026/poster/155839) ![](https://img.shields.io/badge/year-2026-red)
+* GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/155907) ![](https://img.shields.io/badge/year-2026-red)
 * LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-driven Prompt Self-Distillation [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LOREAL_Mitigating_Low-Resolution_Challenges_in_Vision-Language_Models_with_Attribute-driven_Prompt_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Prompt-Anchored_Vision-Text_Distillation_for_Lifelong_Person_Re-identification_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Reconstructing CLIP for Open-Vocabulary Dense Perception [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Reconstructing_CLIP_for_Open-Vocabulary_Dense_Perception_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -343,6 +395,10 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * Align before Fuse: Vision and Language Representation Learning with Momentum Distillation [[Paper]](https://arxiv.org/abs/2107.07651) ![](https://img.shields.io/badge/year-2021-lightgrey)
 
 ## Section VII: Multi-teacher Distillation
+* LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving [[Paper]](https://neurips.cc/virtual/2026/poster/148177) ![](https://img.shields.io/badge/year-2026-red)
+* HandXFM: Semantic-Structural Distillation for Hand Radiograph Foundation Models [[Paper]](https://neurips.cc/virtual/2026/poster/150797) ![](https://img.shields.io/badge/year-2026-red)
+* Co-Evolving Policy Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/152206) ![](https://img.shields.io/badge/year-2026-red)
+* Med-Agentic: Distilling Agentic Medical Reasoning with Internalized Meta-Capabilities [[Paper]](https://neurips.cc/virtual/2026/poster/153012) ![](https://img.shields.io/badge/year-2026-red)
 * SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Beyond Weak Supervision: MLLMs-Guided Graded Knowledge Distillation for Unsupervised Camouflaged Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Beyond_Weak_Supervision_MLLMs-Guided_Graded_Knowledge_Distillation_for_Unsupervised_Camouflaged_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * PseudoGD: Enhancing Spatial Reasoning in Vision-Language Models through Pseudo Geometric Knowledge Distillation [[Paper]](https://aclanthology.org/2026.findings-acl.1539/) ![](https://img.shields.io/badge/year-2026-red)
@@ -368,6 +424,22 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 | Cross-Modal | [Section X](#section-x-structural-compatibility---cross-modal) |
 
 ## Section VIII: Structural Compatibility - Isomorphic
+* MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods [[Paper]](https://neurips.cc/virtual/2026/poster/139294) ![](https://img.shields.io/badge/year-2026-red)
+* Visual-Advantage On-Policy Distillation for Vision-Language Models [[Paper]](https://neurips.cc/virtual/2026/poster/149701) ![](https://img.shields.io/badge/year-2026-red)
+* ViCO: A Training Strategy towards Semantic Aware Dynamic High-Resolution [[Paper]](https://neurips.cc/virtual/2026/poster/150712) ![](https://img.shields.io/badge/year-2026-red)
+* Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/151295) ![](https://img.shields.io/badge/year-2026-red)
+* Watching Itself Watch: Self-Auditing Visual Reliance for Video Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/152190) ![](https://img.shields.io/badge/year-2026-red)
+* Co-Evolving Policy Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/152206) ![](https://img.shields.io/badge/year-2026-red)
+* VC-OPD: Visual Counterfactual On-Policy Distillation for Grounded Vision-Language Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/152275) ![](https://img.shields.io/badge/year-2026-red)
+* Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs [[Paper]](https://neurips.cc/virtual/2026/poster/152441) ![](https://img.shields.io/badge/year-2026-red)
+* COMET: Decoupled Distillation, Routing, and Capacity Control for Task-Agnostic Continual Vision-Language Learning [[Paper]](https://neurips.cc/virtual/2026/poster/152607) ![](https://img.shields.io/badge/year-2026-red)
+* Med-Agentic: Distilling Agentic Medical Reasoning with Internalized Meta-Capabilities [[Paper]](https://neurips.cc/virtual/2026/poster/153012) ![](https://img.shields.io/badge/year-2026-red)
+* DeltaPrompts: Escaping the Zero-Delta Trap in Multimodal Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/153494) ![](https://img.shields.io/badge/year-2026-red)
+* VISD: Enhancing Video Reasoning via Structured Self-Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/154414) ![](https://img.shields.io/badge/year-2026-red)
+* Mental Imagery That Matters: Curing Latent Collapse in Multimodal Reasoning [[Paper]](https://neurips.cc/virtual/2026/poster/154565) ![](https://img.shields.io/badge/year-2026-red)
+* TACO: Towards Task-Consistent Open-Vocabulary Adaptation in Video Recognition [[Paper]](https://neurips.cc/virtual/2026/poster/154934) ![](https://img.shields.io/badge/year-2026-red)
+* Learn Where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding [[Paper]](https://neurips.cc/virtual/2026/poster/155839) ![](https://img.shields.io/badge/year-2026-red)
+* GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/155907) ![](https://img.shields.io/badge/year-2026-red)
 * Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-driven Prompt Self-Distillation [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LOREAL_Mitigating_Low-Resolution_Challenges_in_Vision-Language_Models_with_Attribute-driven_Prompt_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation [[Paper]](https://aclanthology.org/2026.acl-long.2177/) ![](https://img.shields.io/badge/year-2026-red)
@@ -382,7 +454,7 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection [[Paper]](https://proceedings.mlr.press/v306/yan26h.html) ![](https://img.shields.io/badge/year-2026-red)
 * Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026F/html/Sun_Switch-KD_Visual-Switch_Knowledge_Distillation_for_Vision-Language_Models_CVPRF_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs [[Paper]](https://proceedings.mlr.press/v306/chen26am.html) ![](https://img.shields.io/badge/year-2026-red)
-* Hide to See: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation [[Paper]](https://arxiv.org/abs/2605.11651) ![](https://img.shields.io/badge/year-2026-red)
+* Hide to See: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/149574) ![](https://img.shields.io/badge/year-2026-red)
 * LLaVA-KD: A Framework of Distilling Multimodal Large Language Models [[Paper]](https://openaccess.thecvf.com/content/ICCV2025/papers/Cai_LLaVA-KD_A_Framework_of_Distilling_Multimodal_Large_Language_Models_ICCV_2025_paper.pdf) ![](https://img.shields.io/badge/year-2025-orange)
 * VLsI: Verbalized Layers-to-Interactions from Large to Small Vision Language Models [[Paper]](https://arxiv.org/abs/2412.01822) ![](https://img.shields.io/badge/year-2025-orange)
 * MASSV: Multimodal Adaptation and Self-Data Distillation for Speculative Decoding of Vision-Language Models [[Paper]](https://arxiv.org/abs/2505.10526) ![](https://img.shields.io/badge/year-2025-orange)
@@ -406,6 +478,10 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * Open-Vocabulary One-Stage Detection with Hierarchical Visual-Language Knowledge Distillation [[Paper]](https://arxiv.org/abs/2203.10593) ![](https://img.shields.io/badge/year-2022-lightgrey)
 
 ## Section IX: Structural Compatibility - Cross-Architecture
+* HEED: Density-Weighted Residual Alignment for Hybrid Vision-Language Model Distillation [[Paper]](https://neurips.cc/virtual/2026/poster/150667) ![](https://img.shields.io/badge/year-2026-red)
+* HandXFM: Semantic-Structural Distillation for Hand Radiograph Foundation Models [[Paper]](https://neurips.cc/virtual/2026/poster/150797) ![](https://img.shields.io/badge/year-2026-red)
+* Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling [[Paper]](https://neurips.cc/virtual/2026/poster/151938) ![](https://img.shields.io/badge/year-2026-red)
+* ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder [[Paper]](https://neurips.cc/virtual/2026/poster/151998) ![](https://img.shields.io/badge/year-2026-red)
 * SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Beyond Weak Supervision: MLLMs-Guided Graded Knowledge Distillation for Unsupervised Camouflaged Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Beyond_Weak_Supervision_MLLMs-Guided_Graded_Knowledge_Distillation_for_Unsupervised_Camouflaged_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_NoOVD_Novel_Category_Discovery_and_Embedding_for_Open-Vocabulary_Object_Detection_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
@@ -435,6 +511,11 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 * MiniVLM: A Smaller and Faster Vision-Language Model [[Paper]](https://arxiv.org/abs/2012.06946) ![](https://img.shields.io/badge/year-2021-lightgrey)
 
 ## Section X: Structural Compatibility - Cross-Modal
+* LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving [[Paper]](https://neurips.cc/virtual/2026/poster/148177) ![](https://img.shields.io/badge/year-2026-red)
+* ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/151797) ![](https://img.shields.io/badge/year-2026-red)
+* Multi-view Relational Distillation for Spatial Reasoning with Vision-Language Models [[Paper]](https://neurips.cc/virtual/2026/poster/152091) ![](https://img.shields.io/badge/year-2026-red)
+* Mind the Heads: Topological Representation Alignment for Multimodal LLMs [[Paper]](https://neurips.cc/virtual/2026/poster/152687) ![](https://img.shields.io/badge/year-2026-red)
+* Spatial Representation Distillation and Knowledge Routing for Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/154721) ![](https://img.shields.io/badge/year-2026-red)
 * Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Prompt-Anchored_Vision-Text_Distillation_for_Lifelong_Person_Re-identification_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * Thermal-Det: Language-Guided Cross-Modal Distillation for Open-Vocabulary Thermal Object Detection [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Ranasinghe_Thermal-Det_Language-Guided_Cross-Modal_Distillation_for_Open-Vocabulary_Thermal_Object_Detection_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * BEVLM: Distilling Semantic Knowledge from LLMs into Bird's-Eye View Representations [[Paper]](https://arxiv.org/abs/2603.06576) ![](https://img.shields.io/badge/year-2026-red)
@@ -466,6 +547,9 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 ## Knowledge Distillation for Vision-Language-Action Models
 
+* LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving [[Paper]](https://neurips.cc/virtual/2026/poster/148177) ![](https://img.shields.io/badge/year-2026-red)
+* ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/151797) ![](https://img.shields.io/badge/year-2026-red)
+* Spatial Representation Distillation and Knowledge Routing for Vision-Language-Action Models [[Paper]](https://neurips.cc/virtual/2026/poster/154721) ![](https://img.shields.io/badge/year-2026-red)
 * FD-VLA: Force-Distilled Vision-Language-Action Model for Contact-Rich Manipulation [[Paper]](https://arxiv.org/abs/2602.02142) ![](https://img.shields.io/badge/year-2026-red)
 * VISTA: Enhancing Visual Conditioning via Track-Following Preference Optimization in Vision-Language-Action Models [[Paper]](https://arxiv.org/abs/2602.05049) ![](https://img.shields.io/badge/year-2026-red)
 * Shallow-π: Knowledge Distillation for Flow-based VLAs [[Paper]](https://arxiv.org/abs/2601.20262) ![](https://img.shields.io/badge/year-2026-red)
@@ -485,6 +569,7 @@ This survey organizes VLM distillation methods along three **orthogonal** axes. 
 
 
 ## Knowledge Distillation for Vision-Language Embedding Models
+* ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder [[Paper]](https://neurips.cc/virtual/2026/poster/151998) ![](https://img.shields.io/badge/year-2026-red)
 * SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html) ![](https://img.shields.io/badge/year-2026-red)
 * NanoVDR: Distilling a 2B Vision-Language Retriever into a 70M Text-Only Encoder for Visual Document Retrieval [[Paper]](https://aclanthology.org/2026.emnlp-main.71/) ![](https://img.shields.io/badge/year-2026-red)
 * MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations [[Paper]](https://aclanthology.org/2026.emnlp-main.1187/) ![](https://img.shields.io/badge/year-2026-red)
